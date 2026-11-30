@@ -27,3 +27,16 @@ La différence entre echo et var_dump() :
 
 Donc, var_dump() permet d'afficher
 le type et la valeur de la variable.
+
+
+### Exercice 5
+
+| Moyenne | Résultat |
+
+| -1 | Note invalide |
+| 9 | Non validé |
+| 10 | Passable |
+| 12 | Assez bien |
+| 14 | Bien |
+| 16 | Très bien |
+| 21 | Note invalide |
